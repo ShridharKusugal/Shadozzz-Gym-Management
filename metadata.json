@@ -1,0 +1,6 @@
+{
+  "name": "Shadozzz Gym Management",
+  "description": "Premium interactive Gym Management System UI/UX prototype for Shadozzz Gym Unisex Fitness Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
